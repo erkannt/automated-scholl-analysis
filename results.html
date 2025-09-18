@@ -1,0 +1,97 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Morphology Analysis Results</title>
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <main>
+      <h1>Morphology Analysis Results</h1>
+      <article>
+        <h2>Sholl counts</h2>
+        <img alt="" src="./results/sholl-counts.svg" />
+      </article>
+      <article>
+        <h2>Comparison of Area under Curve</h2>
+        <img alt="" src="./results/area-under-curve.svg" />
+      </article>
+      <article>
+        <h2>Cell counts</h2>
+        <div class="switcher">
+          <section>
+            <h3>Manual selection results</h3>
+            <img alt="" src="./results/sample-counts.svg" />
+          </section>
+          <section>
+            <h3>Only 'yes' cells</h3>
+            <div id="cell-counts">
+              <table class="dataframe">
+                <thead>
+                  <tr style="text-align: right">
+                    <th>condition</th>
+                    <th>stiffness</th>
+                    <th>count</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>H2</td>
+                    <td>100Pa</td>
+                    <td>68</td>
+                  </tr>
+                  <tr>
+                    <td>H2</td>
+                    <td>10kPa</td>
+                    <td>57</td>
+                  </tr>
+                  <tr>
+                    <td>HWT</td>
+                    <td>100Pa</td>
+                    <td>57</td>
+                  </tr>
+                  <tr>
+                    <td>HWT</td>
+                    <td>10kPa</td>
+                    <td>31</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </article>
+      <article>
+        <h2>Dendrite length</h2>
+        <p>
+          Length is the number of pixels of the skeletonized dendrites (based on
+          BF images) that lie more than 20μm from the center of the nucleus
+          divided by px/μm.
+        </p>
+        <img alt="" src="./results/dendrite-length.svg" />
+        <h3>Median dendrite length ratios</h3>
+        <div id="dendrite-length-ratio">
+          <table class="dataframe">
+            <thead>
+              <tr style="text-align: right">
+                <th>condition</th>
+                <th>length soft/length stiff</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>H2</td>
+                <td>0.983333</td>
+              </tr>
+              <tr>
+                <td>HWT</td>
+                <td>0.849260</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>

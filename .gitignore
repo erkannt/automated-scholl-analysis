@@ -1,0 +1,8 @@
+output/
+node_modules/
+preserved_output/
+__pycache__/
+*.h5
+config.ini
+results/**/*.png
+.venv/
